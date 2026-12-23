@@ -14,7 +14,7 @@
 - [ ] Mobile data
 - [ ] Bluetooth
 - [ ] GPS
-- [ ] Camera & Flashlight
+- [x] Camera & Flashlight
 - [x] hide «KERNEL IS NOT SEANDROID ENFORCING»
 - [ ] OTA updates
 - [ ] SELinux (Enforcing)

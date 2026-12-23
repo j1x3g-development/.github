@@ -13,7 +13,7 @@
 - [x] Wi-Fi
 - [ ] Mobile data
 - [x] Bluetooth
-- [ ] GPS
+- [x] GPS
 - [x] Camera & Flashlight
 - [x] hide «KERNEL IS NOT SEANDROID ENFORCING»
 - [ ] OTA updates

@@ -7,9 +7,10 @@
 - [x] Touchscreen
 - [x] Buttons (Power, Volume, Home, Recents, Back)
 - [x] MicroSD card
-- [ ] Audio
-- [ ] Vibration / Haptics
-- [ ] Wi-Fi
+- [x] Audio
+- [x] Brightness
+- [x] Vibration / Haptics
+- [x] Wi-Fi
 - [ ] Mobile data
 - [ ] Bluetooth
 - [ ] GPS

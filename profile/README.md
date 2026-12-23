@@ -12,7 +12,7 @@
 - [x] Vibration / Haptics
 - [x] Wi-Fi
 - [ ] Mobile data
-- [ ] Bluetooth
+- [x] Bluetooth
 - [ ] GPS
 - [x] Camera & Flashlight
 - [x] hide «KERNEL IS NOT SEANDROID ENFORCING»

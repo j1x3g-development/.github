@@ -11,7 +11,7 @@
 - [x] Brightness
 - [x] Vibration / Haptics
 - [x] Wi-Fi
-- [ ] Mobile data
+- [x] RIL (Mobile data)
 - [x] Bluetooth
 - [x] GPS
 - [x] Camera & Flashlight
